@@ -1,0 +1,9 @@
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.idea/
+.vscode/
+android/.gradle/
+ios/Pods/
+ios/Flutter/Flutter.framework/  
